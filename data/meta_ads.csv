@@ -3145,15 +3145,15 @@ reporting_starts,reporting_ends,campaign_name,adset_name,ad_name,amount_spent,re
 2026-11-28,2026-11-28,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S10-Video-01112026,3.01,,1.0,52.0,49.0,57.884615,-,-,-
 2026-11-28,2026-11-28,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S8.Video 04112026,42.21,,29.0,876.0,700.0,48.184932,Below average - Bottom 10% of ads,Average,Average
 2026-11-28,2026-11-28,5 Dec Workshop,Engaged - Klang Valley,Video - clean,0.2,,0.0,9.0,8.0,22.222222,-,-,-
-2026-11-29,2026-11-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 Video 019,75.28,3.0,44,1805,1693,41.706371,Below average - Bottom 35% of ads,Below average - Bottom 35% of ads,Average
-2026-11-29,2026-11-29,Singapore Ads,Singapore New Leads,120926 MY Daryl M8 Video 019 - Copy,150.85,5.0,29,1053,956,143.25736,Below average - Bottom 35% of ads,Average,Above average
-2026-11-29,2026-11-29,Singapore Ads,Singapore New Leads,120926 MY Daryl M8 Video 021 - Copy,161.13,1.0,33,866,769,186.062356,Below average - Bottom 35% of ads,Average,Above average
-2026-11-29,2026-11-29,5 Dec Workshop,Engaged - Klang Valley,Poster - clean,30.44,,41,816,631,37.303922,-,-,-
-2026-11-29,2026-11-29,Singapore Ads,Singapore New Leads,S01-video-011126 - Copy,33.96,,16,249,192,136.385542,-,-,-
-2026-11-29,2026-11-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S02-01112026,196.57,4.0,147,4006,3735,49.068897,Below average - Bottom 20% of ads,Below average - Bottom 35% of ads,Average
-2026-11-29,2026-11-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S07-Video-01112026,1.8,,3,50,36,36,-,-,-
-2026-11-29,2026-11-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S10-Video-01112026,3.88,,1,67,65,57.910448,-,-,-
-2026-11-29,2026-11-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S8.Video 04112026,36.29,3.0,40,732,647,49.576503,Below average - Bottom 10% of ads,Below average - Bottom 35% of ads,Average
+2026-11-29,2026-11-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 Video 019,75.28,3.0,44.0,1805.0,1693.0,41.706371,Below average - Bottom 35% of ads,Below average - Bottom 35% of ads,Average
+2026-11-29,2026-11-29,Singapore Ads,Singapore New Leads,120926 MY Daryl M8 Video 019 - Copy,150.85,5.0,29.0,1053.0,956.0,143.25736,Below average - Bottom 35% of ads,Average,Above average
+2026-11-29,2026-11-29,Singapore Ads,Singapore New Leads,120926 MY Daryl M8 Video 021 - Copy,161.13,1.0,33.0,866.0,769.0,186.062356,Below average - Bottom 35% of ads,Average,Above average
+2026-11-29,2026-11-29,5 Dec Workshop,Engaged - Klang Valley,Poster - clean,30.44,,41.0,816.0,631.0,37.303922,-,-,-
+2026-11-29,2026-11-29,Singapore Ads,Singapore New Leads,S01-video-011126 - Copy,33.96,,16.0,249.0,192.0,136.385542,-,-,-
+2026-11-29,2026-11-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S02-01112026,196.57,4.0,147.0,4006.0,3735.0,49.068897,Below average - Bottom 20% of ads,Below average - Bottom 35% of ads,Average
+2026-11-29,2026-11-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S07-Video-01112026,1.8,,3.0,50.0,36.0,36.0,-,-,-
+2026-11-29,2026-11-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S10-Video-01112026,3.88,,1.0,67.0,65.0,57.910448,-,-,-
+2026-11-29,2026-11-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S8.Video 04112026,36.29,3.0,40.0,732.0,647.0,49.576503,Below average - Bottom 10% of ads,Below average - Bottom 35% of ads,Average
 2026-11-30,2026-11-30,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 Video 019,63.66,2.0,41,1552,1428,41.018041,Below average - Bottom 35% of ads,Below average - Bottom 35% of ads,Average
 2026-11-30,2026-11-30,Singapore Ads,Singapore New Leads,120926 MY Daryl M8 Video 019 - Copy,99.16,,12,592,563,167.5,Below average - Bottom 35% of ads,Average,Above average
 2026-11-30,2026-11-30,Singapore Ads,Singapore New Leads,120926 MY Daryl M8 Video 021 - Copy,117.97,,21,486,457,242.736626,-,-,-
@@ -3213,8 +3213,8 @@ reporting_starts,reporting_ends,campaign_name,adset_name,ad_name,amount_spent,re
 2026-12-04,2026-12-04,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S02-01112026,112.81,4.0,82,2827,2759,39.904492,Below average - Bottom 20% of ads,Below average - Bottom 35% of ads,Above average
 2026-12-04,2026-12-04,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S07-Video-01112026,0.35,,0,14,13,25,-,-,-
 2026-12-04,2026-12-04,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S10-Video-01112026,3.8,,4,106,95,35.849057,-,-,-
-2026-12-04,2026-12-04,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S8.Video 04112026,21.55,2.0,22,511,453,42.172211,Below average - Bottom 10% of ads,Below average - Bottom 35% of ads,Average
-2026-12-05,2026-12-05,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 Video 019,142.39,7.0,124,5601,5302,25.422246,Below average - Bottom 35% of ads,Below average - Bottom 35% of ads,Above average
+2026-12-04,2026-12-04,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S8.Video 04112026,21.55,2.0,22,511,453,42.172211,Below average - Bottom 10% of ads,Average,Average
+2026-12-05,2026-12-05,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 Video 019,142.39,7.0,124,5601,5302,25.422246,Below average - Bottom 35% of ads,Below average - Bottom 35% of ads,Average
 2026-12-05,2026-12-05,SG Test · Dec 2026,SG 05 · Positive Parenting Solutions,Ad1 · Video 017,2.62,,4,23,22,113.913043,-,-,-
 2026-12-05,2026-12-05,SG Test · Dec 2026,SG 04 · Peaceful Parenting,Ad2 · Hook 007,0,,0,1,1,0,-,-,-
 2026-12-05,2026-12-05,SG Test · Dec 2026,SG 05 · Positive Parenting Solutions,Ad3 · Video 010,0.07,,0,1,1,70,-,-,-
@@ -3434,7 +3434,7 @@ reporting_starts,reporting_ends,campaign_name,adset_name,ad_name,amount_spent,re
 2026-12-26,2026-12-26,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S07-Video-01112026,0.47,,0,19,19,24.736842,-,-,-
 2026-12-26,2026-12-26,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S10-Video-01112026,5.15,,3,60,58,85.833333,-,-,-
 2026-12-26,2026-12-26,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S8.Video 04112026,8.65,2.0,10,196,172,44.132653,-,-,-
-2026-12-27,2026-12-27,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 Video 019,74.63,2.0,46,2744,2644,27.197522,-,-,-
+2026-12-27,2026-12-27,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 Video 019,74.63,2.0,46,2744,2644,27.197522,Below average - Bottom 35% of ads,Below average - Bottom 35% of ads,Above average
 2026-12-27,2026-12-27,SG Test · Dec 2026,SG 05 · Positive Parenting Solutions,Ad1 · Video 017,0.63,,1,8,8,78.75,-,-,-
 2026-12-27,2026-12-27,SG Test · Dec 2026,SG 03 · Child Development,Ad2 · Hook 007,0.09,,0,3,3,30,-,-,-
 2026-12-27,2026-12-27,SG Test · Dec 2026,SG 03 · Child Development,Ad3 · Video 010,0.72,,1,8,8,90,-,-,-
@@ -3444,7 +3444,7 @@ reporting_starts,reporting_ends,campaign_name,adset_name,ad_name,amount_spent,re
 2026-12-27,2026-12-27,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S07-Video-01112026,2.23,,0,56,34,39.821429,-,-,-
 2026-12-27,2026-12-27,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S10-Video-01112026,8.02,1.0,3,161,145,49.813665,-,-,-
 2026-12-27,2026-12-27,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S8.Video 04112026,7.62,,14,208,171,36.634615,-,-,-
-2026-12-28,2026-12-28,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 Video 019,65.86,3.0,59,3074,3013,21.424854,-,-,-
+2026-12-28,2026-12-28,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 Video 019,66.3,3.0,59,3083,3022,21.505028,-,-,-
 2026-12-28,2026-12-28,SG Test · Dec 2026,SG 05 · Positive Parenting Solutions,Ad1 · Video 017,0.88,,0,10,10,88,-,-,-
 2026-12-28,2026-12-28,SG Test · Dec 2026,SG 04 · Peaceful Parenting,Ad2 · Hook 007,0.02,,0,2,2,10,-,-,-
 2026-12-28,2026-12-28,SG Test · Dec 2026,SG 03 · Child Development,Ad3 · Video 010,0.01,,0,1,1,10,-,-,-
@@ -3454,13 +3454,23 @@ reporting_starts,reporting_ends,campaign_name,adset_name,ad_name,amount_spent,re
 2026-12-28,2026-12-28,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S07-Video-01112026,1.08,,1,44,29,24.545455,-,-,-
 2026-12-28,2026-12-28,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S10-Video-01112026,7.24,1.0,2,119,107,60.840336,-,-,-
 2026-12-28,2026-12-28,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S8.Video 04112026,10.76,,11,230,192,46.782609,-,-,-
-2026-12-29,2026-12-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 Video 019,31.19,2.0,22,1484,1450,21.01752,-,-,-
-2026-12-29,2026-12-29,SG Test · Dec 2026,SG 05 · Positive Parenting Solutions,Ad1 · Video 017,0.47,,0,4,4,117.5,-,-,-
-2026-12-29,2026-12-29,SG Test · Dec 2026,SG 02 · Parenting Styles,Ad2 · Hook 007,0.11,,0,1,1,110,-,-,-
-2026-12-29,2026-12-29,SG Test · Dec 2026,SG 03 · Child Development,Ad3 · Video 010,0.09,,0,1,1,90,-,-,-
-2026-12-29,2026-12-29,SG Test · Dec 2026,SG 03 · Child Development,Ad4 · Video 003,0.37,,0,6,5,61.666667,-,-,-
+2026-12-29,2026-12-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 Video 019,69.6,5.0,59,3754,3602,18.540224,-,-,-
+2026-12-29,2026-12-29,SG Test · Dec 2026,SG 05 · Positive Parenting Solutions,Ad1 · Video 017,1.32,,0,16,16,82.5,-,-,-
+2026-12-29,2026-12-29,SG Test · Dec 2026,SG 03 · Child Development,Ad2 · Hook 007,0.06,,1,2,2,30,-,-,-
+2026-12-29,2026-12-29,SG Test · Dec 2026,SG 03 · Child Development,Ad3 · Video 010,0.12,,0,2,2,60,-,-,-
+2026-12-29,2026-12-29,SG Test · Dec 2026,SG 05 · Positive Parenting Solutions,Ad4 · Video 003,0.11,,0,1,1,110,-,-,-
 2026-12-29,2026-12-29,SG Test · Dec 2026,SG 05 · Positive Parenting Solutions,Ad5 · Image Focus homework,0.04,,0,2,2,20,-,-,-
-2026-12-29,2026-12-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S02-01112026,5.3,,1,143,138,37.062937,-,-,-
-2026-12-29,2026-12-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S07-Video-01112026,1.14,,0,7,7,162.857143,-,-,-
-2026-12-29,2026-12-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S10-Video-01112026,3.41,,2,50,43,68.2,-,-,-
-2026-12-29,2026-12-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S8.Video 04112026,5.11,,6,113,97,45.221239,-,-,-
+2026-12-29,2026-12-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S02-01112026,13.7,,10,422,412,32.464455,-,-,-
+2026-12-29,2026-12-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S07-Video-01112026,1.5,,1,25,22,60,-,-,-
+2026-12-29,2026-12-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S10-Video-01112026,13.66,,4,190,170,71.894737,-,-,-
+2026-12-29,2026-12-29,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S8.Video 04112026,16.02,,13,297,247,53.939394,-,-,-
+2026-12-30,2026-12-30,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 Video 019,38.36,2.0,23,1592,1537,24.095477,-,-,-
+2026-12-30,2026-12-30,SG Test · Dec 2026,SG 05 · Positive Parenting Solutions,Ad1 · Video 017,0.16,,0,4,4,40,-,-,-
+2026-12-30,2026-12-30,SG Test · Dec 2026,SG 03 · Child Development,Ad2 · Hook 007,0.03,,0,2,2,15,-,-,-
+2026-12-30,2026-12-30,SG Test · Dec 2026,SG 03 · Child Development,Ad3 · Video 010,0.31,1.0,2,3,3,103.333333,-,-,-
+2026-12-30,2026-12-30,SG Test · Dec 2026,SG 03 · Child Development,Ad4 · Video 003,0.55,,3,11,11,50,-,-,-
+2026-12-30,2026-12-30,SG Test · Dec 2026,SG 03 · Child Development,Ad5 · Image Focus homework,0.21,,0,4,4,52.5,-,-,-
+2026-12-30,2026-12-30,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S02-01112026,6.53,,3,134,132,48.731343,-,-,-
+2026-12-30,2026-12-30,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S07-Video-01112026,0.39,,0,11,9,35.454545,-,-,-
+2026-12-30,2026-12-30,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S10-Video-01112026,2.42,,2,50,47,48.4,-,-,-
+2026-12-30,2026-12-30,120926 MY Daryl M8 DT LEADS,120926 MY Daryl M8 DT LEADS,S8.Video 04112026,5.55,,2,121,110,45.867769,-,-,-
